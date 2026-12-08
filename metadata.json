@@ -1,0 +1,6 @@
+{
+  "name": "ChromaCut",
+  "description": "Pro mobile video and photo studio with advanced filters, precision trimming tools, and real-time transition effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
